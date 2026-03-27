@@ -124,7 +124,7 @@
     "eslint-plugin-babel": "5.3.1",
     "faker": "5.5.3",
     "fs-extra": "11.2.0",
-    "glob": "8.1.0",
+    "glob": "12.0.0",
     "google-caja-bower": "https://github.com/acburdine/google-caja-bower#ghost",
     "keymaster": "https://github.com/madrobby/keymaster.git",
     "liquid-fire": "0.34.0",
@@ -143,11 +143,11 @@
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "reframe.js": "4.0.2",
-    "semver": "7.6.2",
+    "semver": "7.7.4",
     "testem": "3.13.0",
     "tracked-built-ins": "3.3.0",
     "util": "0.12.5",
-    "validator": "7.2.0",
+    "validator": "13.15.22",
     "walk-sync": "3.0.0"
   },
   "ember-addon": {
@@ -173,7 +173,7 @@
   "dependencies": {
     "jose": "4.15.5",
     "path-browserify": "1.0.1",
-    "webpack": "5.91.0"
+    "webpack": "5.104.1"
   },
   "nx": {
     "targets": {
