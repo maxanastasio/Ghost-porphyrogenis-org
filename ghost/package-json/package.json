@@ -28,6 +28,6 @@
     "@tryghost/errors": "1.3.2",
     "@tryghost/tpl": "0.1.30",
     "fs-extra": "11.2.0",
-    "lodash": "4.17.21"
+    "lodash": "4.18.1"
   }
 }
