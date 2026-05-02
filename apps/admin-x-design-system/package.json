@@ -50,7 +50,7 @@
     "storybook": "7.6.19",
     "ts-node": "10.9.2",
     "typescript": "5.4.5",
-    "vite": "4.5.3",
+    "vite": "6.4.2",
     "vite-plugin-svgr": "3.3.0"
   },
   "dependencies": {
@@ -63,7 +63,7 @@
     "@uiw/react-codemirror": "4.22.1",
     "autoprefixer": "10.4.19",
     "clsx": "2.1.1",
-    "postcss": "8.4.38",
+    "postcss": "8.5.10",
     "postcss-import": "16.1.0",
     "react-colorful": "5.6.1",
     "react-hot-toast": "2.4.1",
